@@ -1,0 +1,50 @@
+1. What is semantic HTML? Why we use it?
+2. Diff btw <div> and <section> ?
+3. What does alt do in <img> ?
+4. How do you make a link open a new tab?
+5. Diff btw inline, block and inline-block elements?
+6. diff btw paragraph and span 
+7. How do you make a form field required without javascript?
+
+
+/// Attributes - 
+alt (img)
+href (a)
+target="_blank" (a)
+download 
+
+
+
+//CSS Syntax - 
+selector{
+    property:value;
+}
+
+// Different types of selector (jo aapko pata hona chaiye)
+
+- Elements -> h2, p, div, section, img, video, a, button
+
+- Class -> .name{} - Same property on different elements
+
+- ID -> #name{} - Special 
+
+- Attributes -> input[placeholder="hello"]{}
+
+- Pseudo Element Selector -> input::placeholder
+
+- Pseudo Class Selector -> button:hover{}
+
+- Universal Selector -> *{}
+
+- Descendant Selector -> .hello h3
+
+- Child Selector -> .hello>h3
+
+
+//Box Model in CSS
+
+Content 
+Padding
+Margin
+Border
+
